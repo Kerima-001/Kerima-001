@@ -12,7 +12,7 @@ I build systems that don't just demo well , they actually work.
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/kerima_kiki__)
 [![Spotify](https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/user/31oarcnqsweujzbcnuzg3iy5liqy?si=fa6a3bc034ac4a18)
 
- New Haven, CT &nbsp;|&nbsp;  B.S. Computer Science, Business Analytics & Math Minor &nbsp;|&nbsp;  Open to Full-Time Roles
+ B.S. Computer Science, Business Analytics & Math Minor &nbsp;|&nbsp;  Open to Full-Time Roles
 
 </div>
 
