@@ -41,41 +41,16 @@ class Kerima:
         return "consistent, intentional, documented commits"
 ```
 
-<br>
-
-## By the Numbers
-
-<div align="center">
-
-| Metric | Detail |
-|:---:|:---|
-|  **Python** | Primary language across 80%+ of all projects |
-|  **6** | Original projects built from scratch |
-|  **4** | Full database schemas designed and implemented |
-|  **3** | REST APIs built and deployed with FastAPI and Flask |
-|  **5+** | Analytics dashboards and data visualizations shipped |
-|  **2** | AI-powered applications built with LangChain and scikit-learn |
-|  **1** | Quantum ML classifier built with Qiskit |
-|  **2** | Software engineering internships completed |
-|  **2** | Programming competitions won |
-|  **1** | Hackathon organized as club president |
-|  **25%** | Reporting efficiency improvement from systems I built |
-|  **3+** | Years spent tutoring and mentoring fellow students |
-
-</div>
-
-<br>
-
 ## What I Build
 
-I don't specialize in just one layer of the stack. I design and build across all of them being interactive React dashboards, FastAPI backends, ML pipelines, SQLite/PostgreSQL databases, Flutter mobile apps, and quantum classifiers. Python is the connective tissue behind nearly all of it.
+I don't specialize in just one layer of the stack. I design and build across all of them being interactive React dashboards, FastAPI backends, ML pipelines and database.  Python is the connective tissue behind nearly all of it.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ###  RetentionIQ Pro
-A full-stack churn prediction platform. Trains a scikit-learn model on real customer behavioral data  spend, support tickets, tenure, satisfaction score and surfaces live predictions through an interactive React dashboard. Move a slider and the retention probability, risk score, signal breakdown, and personalized recommendations update instantly. Includes an experimental Qiskit Quantum SVM benchmarked against the classical model.
+A full stack churn prediction platform. Trains a scikit-learn model on real customer behavioral data  spend, support tickets, tenure, satisfaction score and surfaces live predictions through an interactive React dashboard. Move a slider and the retention probability, risk score, signal breakdown, and personalized recommendations update instantly. Includes an experimental Qiskit Quantum SVM benchmarked against the classical model.
 
 `Python` `React` `FastAPI` `SQLite` `scikit-learn` `Qiskit`
 
@@ -83,7 +58,8 @@ A full-stack churn prediction platform. Trains a scikit-learn model on real cust
 <td width="50%" valign="top">
 
 ###  EcoSense AI
-A real-time acoustic carbon monitor that runs on nothing but a microphone. Analyzes ambient audio using FFT, RMS amplitude, and zero-crossing rate to estimate occupancy, HVAC load, device activity, and hourly CO₂ output. Outputs a live terminal dashboard with plain-English energy reduction recommendations.
+A real time acoustic carbon monitor that runs on nothing but a microphone. Analyzes ambient audio using FFT, RMS amplitude, and zero-crossing rate to estimate occupancy, HVAC load, device activity, and hourly CO₂ output. Outputs a live terminal dashboard with plain-English energy reduction recommendations.
+
 
 `Python` `NumPy` `sounddevice` `FFT` `Signal Processing`
 
@@ -101,7 +77,7 @@ A full-stack mobile safety platform for university campuses. Location-aware emer
 <td width="50%" valign="top">
 
 ### Department Operations Platform
-An enterprise-grade academic administration system: budget tracking, faculty management, course scheduling, equipment inventory, research grant monitoring, student worker payroll, travel requests, and a full Chart.js analytics dashboard built to simulate real university operations software.
+An enterprise grade academic administration system: budget tracking, faculty management, course scheduling, equipment inventory, research grant monitoring, student worker payroll, travel requests, and a full Chart.js analytics dashboard built to simulate real university operations software.
 
 `Python` `FastAPI` `SQLAlchemy` `SQLite` `Chart.js` `JavaScript
 
@@ -118,8 +94,8 @@ Eliminates the most tedious part of engineering. Automatically generates API doc
 </td>
 <td width="50%" valign="top">
 
-### Course Scheduling Intelligence
-My senior capstone. Scrapes live course availability, pulls from institutional APIs, and recommends the right courses based on a student's completed history, degree requirements, and scheduling constraints.
+### AI Course Schedule
+My senior capstone. Scrapes live course availability, pulls from institutional APIs, and recommends the right courses based on a student's completed history, degree requirements, and scheduling constraints.And with guidance with Dr.Steven Rosenberg.
 
 `Python` `Selenium` `REST APIs` `Automation`
 
