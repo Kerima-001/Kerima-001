@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Kerima 👋🏽
+# Hi, I'm Kerima 
 
 ### Software Engineer · Full-Stack Developer · AI Builder
 
@@ -171,7 +171,6 @@ My senior capstone. Scrapes live course availability, pulls from institutional A
 
 ## Recognition & Leadership
 
--  **Dean's List** - maintained academic excellence throughout my degree
 -  **STEM Recognition Award** · Senior Capstone Recognition · Academic Excellence Award
 -  **2× Programming Competition Winner** · Student Success Mentor Recognition
 -  Built systems that improved departmental reporting efficiency by **25%**
@@ -191,6 +190,7 @@ I read constantly. I travel when I can and love seeing how different cultures ap
 ---
 
 <div align="center">
+
 ### Actively looking for Open Roles.
  
 [![LinkedIn](https://img.shields.io/badge/Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kerima-mussa-a72735277)
