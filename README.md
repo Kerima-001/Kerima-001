@@ -30,16 +30,12 @@ I lead, too. President of the Mathematics & Computer Science Club. Organizer of 
 
 ```python
 class Kerima:
-    location      = "New Haven, CT"
-    degree        = "B.S. Computer Science · Business Analytics & Math Minor"
-    primary_lang  = "Python"                       
+    degree        = "B.S. Computer Science · Business Analytics & Math Minor"                    
     languages     = ["Python", "JavaScript", "Java", "SQL"]
     frameworks    = ["React", "FastAPI", "Flask", "Flutter", "LangChain"]
-    databases     = ["PostgreSQL", "SQLite", "SQL Server"]
     tools         = ["Power BI", "Selenium", "Git", "GitHub Actions", "Firebase"]
-    quantum       = ["Qiskit", "Qiskit ML", "Qiskit Aer", "CUDA-Q"]
     currently     = "building things that matter · learning things that last"
-    looking_for   = ["new grad roles", "internships", "interesting collaborations"]
+    looking_for   = ["new grad roles", "internships"]
 
     def ship(self):
         return "consistent, intentional, documented commits"
@@ -195,12 +191,8 @@ I read constantly. I travel when I can and love seeing how different cultures ap
 ---
 
 <div align="center">
-
-*"Technology is most powerful when it creates opportunities, solves problems, and improves lives."*
-
-### 🟢 Actively looking for software engineering roles and interesting collaborations.
-### If you're building something meaningful, I want to hear about it.
-
+### Actively looking for Open Roles.
+ 
 [![LinkedIn](https://img.shields.io/badge/Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kerima-mussa-a72735277)
 [![Portfolio](https://img.shields.io/badge/See_My_Work-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://kerima-001.github.io/portfolio/)
 [![GitHub](https://img.shields.io/badge/Explore_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kerima-001)
