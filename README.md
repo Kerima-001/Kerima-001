@@ -2,7 +2,7 @@
 
 # Hi, I'm Kerima 
 
-### Software Engineer . Full-Stack Developer . AI Builder . Entry Level Roles
+### Full-Stack Developer . AI Builder . Entry Level Roles
 
 I build systems that don't just demo well , they actually work.
 
