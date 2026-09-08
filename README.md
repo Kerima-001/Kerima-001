@@ -79,7 +79,7 @@ A full-stack mobile safety platform for university campuses. Location-aware emer
 ### Department Operations Platform
 An enterprise grade academic administration system: budget tracking, faculty management, course scheduling, equipment inventory, research grant monitoring, student worker payroll, travel requests, and a full Chart.js analytics dashboard built to simulate real university operations software.
 
-`Python` `FastAPI` `SQLAlchemy` `SQLite` `Chart.js` `JavaScript
+`Python` `FastAPI` `SQLAlchemy` `SQLite` `Chart.js` `JavaScript`
 
 </td>
 </tr>
