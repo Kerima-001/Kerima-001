@@ -1,10 +1,10 @@
 <div align="center">
 
-# Hi, I'm Kerima 
+# Hi, I'm Kerima
 
-### Full-Stack Developer . AI Builder . Entry Level Roles
+### Business Analyst · Data Operations · Data Analytics · AI Builder
 
-I build systems that don't just demo well , they actually work.
+**I build systems that don't just demo well. They actually work.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kerima-mussa-a72735277)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://kerima-001.github.io/portfolio/)
@@ -12,54 +12,71 @@ I build systems that don't just demo well , they actually work.
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/kerima_kiki__)
 [![Spotify](https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/user/31oarcnqsweujzbcnuzg3iy5liqy?si=fa6a3bc034ac4a18)
 
- B.S. Computer Science, Business Analytics & Math Minor &nbsp;|&nbsp;  Open to Full-Time Roles
+**B.S. Computer Science · Minor in Business Analytics & Mathematics**
+**Open to full-time entry-level roles and internships**
 
 </div>
 
 <br>
 
+## At a Glance
+
+| | |
+|---|---|
+| **40%** | less manual reporting time after I automated data collection and reporting at Sheraton |
+| **17%** | faster LLM inference from custom CUDA and Triton kernels at GAO Tek |
+| **65+** | students led as a Tutor Cohort Leader |
+| **7** | internships and technical roles |
+
+<br>
+
 ## About Me
 
-I grew up watching technology reshape everything around me, and I wanted to be part of building it. I didn't always have the perfect path or all the resources.I figured things out, stayed curious, and kept shipping.
+I grew up watching technology reshape everything around me, and I wanted to be part of building it. I didn't always have the perfect path or all the resources. I figured things out, stayed curious, and kept shipping.
 
-I'm a computer science student who thinks in Python first. From FastAPI backends and machine learning pipelines to signal processing, database automation, and quantum machine learning experiments, it's the thread running through almost everything I build. I work across the full stack  predictive systems, enterprise platforms, mobile apps, automation tools because I care more about whether something actually *works* than whether it looks good in a five-minute demo.
+I'm a computer science graduate who thinks in Python first. From FastAPI backends and machine learning pipelines to signal processing, database automation, and quantum machine learning experiments, it's the thread running through almost everything I build. I work across the full stack: predictive systems, enterprise platforms, mobile apps, and automation tools. I care more about whether something actually *works* than whether it looks good in a five-minute demo.
 
-I've interned as a **Software Systems Intern at Sheraton Hotels & Resorts**, building systems used in real hotel operations, and as an **AI & Web Developer Intern at GAO Tek Inc.**, developing AI-powered web tools. Outside of internships, I build my own projects: a churn prediction platform, an acoustic carbon monitor, a campus safety app, an enterprise department management system, and more.
+**Where I've worked**
+- **Software Systems Intern, Sheraton Hotels & Resorts:** built a Python and SQL pipeline plus dashboards used in real hotel operations.
+- **AI & Web Developer Intern, GAO Tek Inc.:** developed AI-powered web tools and GPU kernels for faster LLM inference.
+- **Research Assistant, Boreal Waters Community Foundation:** cleaned and analyzed large datasets on federal funding and policy changes, then presented findings to policymakers.
 
-I lead, too. President of the Mathematics & Computer Science Club. Organizer of my department's first hackathon. Tutor Cohort Leader, Student Ambassador, Resident Assistant, Peer Mentor. I believe the best engineers lift the people around them  that matters to me as much as the code does.
+**How I lead**
+President of the Mathematics & Computer Science Club. Organizer of my department's first hackathon. Tutor Cohort Leader, Student Ambassador, Resident Assistant, and Peer Mentor. I believe the best engineers lift the people around them, and that matters to me as much as the code does.
 
 ```python
 class Kerima:
-    degree        = "B.S. Computer Science · Business Analytics & Math Minor"                    
-    languages     = ["Python", "JavaScript", "Java", "SQL"]
-    frameworks    = ["React", "FastAPI", "Flask", "Flutter", "LangChain"]
-    tools         = ["Power BI", "Selenium", "Git", "GitHub Actions", "Firebase"]
-    currently     = "building things that matter · learning things that last"
-    looking_for   = ["new grad roles", "internships"]
+    degree      = "B.S. Computer Science · Business Analytics & Math Minor"
+    languages   = ["Python", "JavaScript", "Java", "SQL"]
+    frameworks  = ["React", "FastAPI", "Flask", "Flutter", "LangChain"]
+    tools       = ["Power BI", "Selenium", "Git", "GitHub Actions", "Firebase"]
+    currently   = "building things that matter · learning things that last"
+    looking_for = ["new grad roles", "internships"]
 
     def ship(self):
         return "consistent, intentional, documented commits"
 ```
 
+<br>
+
 ## What I Build
 
-I don't specialize in just one layer of the stack. I design and build across all of them being interactive React dashboards, FastAPI backends, ML pipelines and database.  Python is the connective tissue behind nearly all of it.
+I don't specialize in just one layer of the stack. I design and build across all of them: interactive React dashboards, FastAPI backends, ML pipelines, and databases. Python is the connective tissue behind nearly all of it.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-###  RetentionIQ Pro
-A full stack churn prediction platform. Trains a scikit-learn model on real customer behavioral data  spend, support tickets, tenure, satisfaction score and surfaces live predictions through an interactive React dashboard. Move a slider and the retention probability, risk score, signal breakdown, and personalized recommendations update instantly. Includes an experimental Qiskit Quantum SVM benchmarked against the classical model.
+### RetentionIQ Pro
+A full-stack churn prediction platform. It trains a scikit-learn model on real customer behavior data (spend, support tickets, tenure, satisfaction score) and serves live predictions through an interactive React dashboard. Move a slider and the retention probability, risk score, signal breakdown, and personalized recommendations update instantly. Includes an experimental Qiskit quantum SVM benchmarked against the classical model.
 
 `Python` `React` `FastAPI` `SQLite` `scikit-learn` `Qiskit`
 
 </td>
 <td width="50%" valign="top">
 
-###  EcoSense AI
-A real time acoustic carbon monitor that runs on nothing but a microphone. Analyzes ambient audio using FFT, RMS amplitude, and zero-crossing rate to estimate occupancy, HVAC load, device activity, and hourly CO₂ output. Outputs a live terminal dashboard with plain-English energy reduction recommendations.
-
+### EcoSense AI
+A real-time acoustic carbon monitor that runs on nothing but a microphone. It analyzes ambient audio using FFT, RMS amplitude, and zero-crossing rate to estimate occupancy, HVAC load, device activity, and hourly CO₂ output, then shows a live terminal dashboard with plain-English energy reduction tips.
 
 `Python` `NumPy` `sounddevice` `FFT` `Signal Processing`
 
@@ -68,8 +85,8 @@ A real time acoustic carbon monitor that runs on nothing but a microphone. Analy
 <tr>
 <td width="50%" valign="top">
 
-###  Campus Safety Alert App
-A full-stack mobile safety platform for university campuses. Location-aware emergency alerts, incident reporting with GPS and photos, a live campus safety map, and one-tap SOS. Security personnel get a real-time operations dashboard with incident tracking and response analytics.
+### Campus Safety Alert App
+A full-stack mobile safety platform for university campuses. Location-aware emergency alerts, incident reporting with GPS and photos, a live campus safety map, and one-tap SOS. Security staff get a real-time operations dashboard with incident tracking and response analytics.
 
 `Flutter` `Python` `FastAPI` `PostgreSQL` `Firebase` `Google Maps API`
 
@@ -77,7 +94,7 @@ A full-stack mobile safety platform for university campuses. Location-aware emer
 <td width="50%" valign="top">
 
 ### Department Operations Platform
-An enterprise grade academic administration system: budget tracking, faculty management, course scheduling, equipment inventory, research grant monitoring, student worker payroll, travel requests, and a full Chart.js analytics dashboard built to simulate real university operations software.
+An enterprise-grade academic administration system covering budget tracking, faculty management, course scheduling, equipment inventory, research grant monitoring, student worker payroll, and travel requests, with a full Chart.js analytics dashboard. Built to simulate real university operations software.
 
 `Python` `FastAPI` `SQLAlchemy` `SQLite` `Chart.js` `JavaScript`
 
@@ -86,22 +103,33 @@ An enterprise grade academic administration system: budget tracking, faculty man
 <tr>
 <td width="50%" valign="top">
 
-###  AI Documentation System
-Eliminates the most tedious part of engineering. Automatically generates API docs, summarizes codebases, and annotates functions with inline comments — so engineering teams can focus on shipping features instead of writing documentation.
+### AI Documentation System
+Removes the most tedious part of engineering. It automatically generates API docs, summarizes codebases, and adds inline comments to functions, so teams can focus on shipping features instead of writing documentation.
 
 `Python` `LangChain` `FastAPI` `NLP`
 
 </td>
 <td width="50%" valign="top">
 
-### AI Course Schedule
-My senior capstone. Scrapes live course availability, pulls from institutional APIs, and recommends the right courses based on a student's completed history, degree requirements, and scheduling constraints.And with guidance with Dr.Steven Rosenberg.
+### AI Course Schedule (Senior Capstone)
+Scrapes live course availability, pulls from institutional APIs, and recommends the right courses based on a student's completed history, degree requirements, and scheduling constraints. Built with guidance from Dr. Steven Rosenberg.
 
 `Python` `Selenium` `REST APIs` `Automation`
 
 </td>
 </tr>
 </table>
+
+<br>
+
+## Business Analytics Work
+
+The analyst side of what I do: turning raw data into reports people actually use.
+
+- **Reporting automation (Sheraton):** replaced repeated manual data entry with a Python and SQL pipeline, cutting reporting time by 40% and removing recurring errors.
+- **Occupancy and guest satisfaction dashboards:** gave managers a live view instead of a weekly spreadsheet rebuild.
+- **Funding and policy research (Boreal Waters):** integrated large datasets and presented clear findings to policymakers and community groups.
+- **Billing anomaly checks (capstone work):** compared scraped records against expected billing and flagged outliers for review.
 
 <br>
 
@@ -142,22 +170,21 @@ My senior capstone. Scrapes live course availability, pulls from institutional A
 
 </div>
 
-
 <br>
 
 ## Recognition & Leadership
 
--   Academic Excellence Award @ **Student of Business and Economics**
--   Student Success Mentor Recognition 
--   Software Systems Intern @ **Sheraton Hotels & Resorts**
--   AI & Web Developer Intern @ **GAO Tek Inc.**
--   Tutor Cohort Leader · Student Ambassador · Resident Assistant · Peer Mentor
+- **Academic Excellence Award**, School of Business and Economics
+- **Student Success Mentor** recognition
+- **Letter of Recognition for Undergraduate Research**, Boreal Waters Community Foundation
+- **President**, Mathematics & Computer Science Club, and organizer of the department's first hackathon
+- **Tutor Cohort Leader** · Student Ambassador · Resident Assistant · Peer Mentor
 
 <br>
 
 ## Beyond the Code
 
-I read constantly. I travel when I can and love seeing how different cultures approach the same problems in different ways. I mentor because someone once mentored me, and I don't take that lightly. I drink too much coffee, and I have more side-project ideas than hours in the day.I think that's probably a good sign.
+I read constantly. I travel when I can and love seeing how different cultures approach the same problems in different ways. I mentor because someone once mentored me, and I don't take that lightly. I drink too much coffee, and I have more side-project ideas than hours in the day. I think that's probably a good sign.
 
 <br>
 
@@ -165,8 +192,8 @@ I read constantly. I travel when I can and love seeing how different cultures ap
 
 <div align="center">
 
-### Actively looking for Open Roles.
- 
+### Actively looking for open roles
+
 [![LinkedIn](https://img.shields.io/badge/Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kerima-mussa-a72735277)
 [![Portfolio](https://img.shields.io/badge/See_My_Work-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://kerima-001.github.io/portfolio/)
 [![GitHub](https://img.shields.io/badge/Explore_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kerima-001)
