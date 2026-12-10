@@ -14,7 +14,7 @@
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/kerima_kiki__)
 [![Spotify](https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/user/31oarcnqsweujzbcnuzg3iy5liqy?si=fa6a3bc034ac4a18)
 
-**🎓 B.S. Computer Science · Minor in Business Analytics & Mathematics**
+** B.S. Computer Science · Minor in Business Analytics & Mathematics**
 
 ![Open to Work](https://img.shields.io/badge/🟢_OPEN_TO_WORK-Full--time_&_Internships-2ea44f?style=for-the-badge)
 
@@ -28,7 +28,7 @@ I sit at the intersection of **data, business, and engineering**, which means I 
 
 <div align="center">
 
-| 📊 Business & Data | 💻 Software & Engineering | 🤖 AI & Automation |
+| Business & Data | Software & Engineering |  AI & Automation |
 |:---:|:---:|:---:|
 | Business Analyst | Software Engineer | AI / ML Engineer |
 | Data Analyst | Full-Stack Developer | Automation Engineer |
@@ -45,7 +45,7 @@ I sit at the intersection of **data, business, and engineering**, which means I 
 
 <div align="center">
 
-| 🔥 **40%** | 🚀 **17%** | 👥 **65+** | 💼 **7** |
+| **40%** |  **17%** |  **65+** |  **7** |
 |:---:|:---:|:---:|:---:|
 | less manual reporting time after automating data collection at Sheraton | faster LLM inference from custom CUDA & Triton kernels at GAO Tek | students led as a Tutor Cohort Leader | internships & technical roles |
 
@@ -75,7 +75,7 @@ class Kerima:
 
 <br>
 
-## 💼 Experience
+##  Experience
 
 | Role | Company | What I did |
 |---|---|---|
@@ -85,14 +85,14 @@ class Kerima:
 
 <br>
 
-## 📊 Business Analytics Work
+##  Business Analytics Work
 
 The analyst side of what I do: turning raw data into reports people actually use.
 
-- 🏨 **Reporting automation (Sheraton):** replaced repeated manual data entry with a Python + SQL pipeline, cutting reporting time by 40% and removing recurring errors.
-- 📉 **Occupancy & guest satisfaction dashboards:** gave managers a live view instead of a weekly spreadsheet rebuild.
-- 🏛️ **Funding & policy research (Boreal Waters):** integrated large datasets and presented clear findings to policymakers and community groups.
-- 🔍 **Billing anomaly checks (capstone):** compared scraped records against expected billing and flagged outliers for review.
+-  **Reporting automation (Sheraton):** replaced repeated manual data entry with a Python + SQL pipeline, cutting reporting time by 40% and removing recurring errors.
+-  **Occupancy & guest satisfaction dashboards:** gave managers a live view instead of a weekly spreadsheet rebuild.
+-  **Funding & policy research (Boreal Waters):** integrated large datasets and presented clear findings to policymakers and community groups.
+-  **Billing anomaly checks (capstone):** compared scraped records against expected billing and flagged outliers for review.
 
 <br>
 
@@ -104,7 +104,7 @@ I don't specialize in just one layer. I design and build across all of them: Rea
 <tr>
 <td width="50%" valign="top">
 
-### 🔮 RetentionIQ Pro
+###  RetentionIQ Pro
 A full-stack churn prediction platform. Trains a scikit-learn model on real customer behavior (spend, support tickets, tenure, satisfaction) and serves live predictions through an interactive React dashboard. Move a slider and retention probability, risk score, signal breakdown, and recommendations update instantly. Includes an experimental Qiskit quantum SVM benchmarked against the classical model.
 
 `Python` `React` `FastAPI` `SQLite` `scikit-learn` `Qiskit`
@@ -112,7 +112,7 @@ A full-stack churn prediction platform. Trains a scikit-learn model on real cust
 </td>
 <td width="50%" valign="top">
 
-### 🌱 EcoSense AI
+###  EcoSense AI
 A real-time acoustic carbon monitor that runs on nothing but a microphone. Uses FFT, RMS amplitude, and zero-crossing rate to estimate occupancy, HVAC load, device activity, and hourly CO₂ output, with a live terminal dashboard and plain-English energy tips.
 
 `Python` `NumPy` `sounddevice` `FFT` `Signal Processing`
@@ -122,7 +122,7 @@ A real-time acoustic carbon monitor that runs on nothing but a microphone. Uses 
 <tr>
 <td width="50%" valign="top">
 
-### 🚨 Campus Safety Alert App
+###  Campus Safety Alert App
 A full-stack mobile safety platform for university campuses. Location-aware alerts, incident reporting with GPS and photos, a live safety map, and one-tap SOS. Security staff get a real-time operations dashboard with incident tracking and response analytics.
 
 `Flutter` `Python` `FastAPI` `PostgreSQL` `Firebase` `Google Maps API`
@@ -130,7 +130,7 @@ A full-stack mobile safety platform for university campuses. Location-aware aler
 </td>
 <td width="50%" valign="top">
 
-### 🏫 Department Operations Platform
+###  Department Operations Platform
 An enterprise-grade academic administration system covering budgets, faculty, course scheduling, equipment inventory, research grants, student worker payroll, and travel requests, with a full Chart.js analytics dashboard.
 
 `Python` `FastAPI` `SQLAlchemy` `SQLite` `Chart.js` `JavaScript`
@@ -140,7 +140,7 @@ An enterprise-grade academic administration system covering budgets, faculty, co
 <tr>
 <td width="50%" valign="top">
 
-### 📝 AI Documentation System
+###  AI Documentation System
 Removes the most tedious part of engineering. Automatically generates API docs, summarizes codebases, and adds inline comments, so teams can focus on shipping features.
 
 `Python` `LangChain` `FastAPI` `NLP`
@@ -159,7 +159,7 @@ Scrapes live course availability, pulls from institutional APIs, and recommends 
 
 <br>
 
-## 🧰 Tech Stack
+##  Tech Stack
 
 <div align="center">
 
@@ -198,7 +198,7 @@ Scrapes live course availability, pulls from institutional APIs, and recommends 
 
 <br>
 
-## 📊 GitHub Stats
+##  GitHub Stats
 
 <div align="center">
 
@@ -211,19 +211,19 @@ Scrapes live course availability, pulls from institutional APIs, and recommends 
 
 <br>
 
-## 🏆 Recognition & Leadership
+##  Recognition & Leadership
 
-- 🥇 **Academic Excellence Award**, School of Business and Economics
-- 🌟 **Student Success Mentor** recognition
-- 📜 **Letter of Recognition for Undergraduate Research**, Boreal Waters Community Foundation
-- 🧑‍💻 **President**, Mathematics & Computer Science Club, and organizer of the department's first hackathon
-- 🤝 **Tutor Cohort Leader** · Student Ambassador · Resident Assistant · Peer Mentor
+-  **Academic Excellence Award**, School of Business and Economics
+-  **Student Success Mentor** recognition
+-  **Letter of Recognition for Undergraduate Research**, Boreal Waters Community Foundation
+-  **President**, Mathematics & Computer Science Club, and organizer of the department's first hackathon
+-  **Tutor Cohort Leader** · Student Ambassador · Resident Assistant · Peer Mentor
 
 I believe the best engineers (and analysts) lift the people around them. That matters to me as much as the code does.
 
 <br>
 
-## ☕ Beyond the Code
+##  Beyond the Code
 
 I read constantly. I travel when I can and love seeing how different cultures approach the same problems in different ways. I mentor because someone once mentored me, and I don't take that lightly. I drink too much coffee, and I have more side-project ideas than hours in the day. I think that's probably a good sign.
 
@@ -231,7 +231,7 @@ I read constantly. I travel when I can and love seeing how different cultures ap
 
 <div align="center">
 
-### 🚀 Let's build something that works
+### 🚀Let's build something that works
 
 [![LinkedIn](https://img.shields.io/badge/Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kerima-mussa-a72735277)
 [![Portfolio](https://img.shields.io/badge/See_My_Work-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://kerima-001.github.io/portfolio/)
