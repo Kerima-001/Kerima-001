@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=8A3FFC&center=true&vCenter=true&width=720&lines=%3E+building+full-stack+apps;%3E+writing+custom+GPU+kernels;%3E+shipping+things+that+actually+work_" alt="Building full-stack apps and custom GPU kernels" />
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-6929C4?style=for-the-badge)](https://kerima-001.github.io/portfolio/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-6929C4?style=for-the-badge)](https://kerima-001.github.io/Portfoilio_b/)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-161b22?style=for-the-badge)](https://linkedin.com/in/kerima-mussa-a72735277)
 [![Email](https://img.shields.io/badge/EMAIL-161b22?style=for-the-badge)](mailto:kerimamusa2021@gmail.com)
 
