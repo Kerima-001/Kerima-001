@@ -149,8 +149,7 @@ devops:    [AWS, Azure, Docker, GitHub Actions, Git]
 - **Certified:** Microsoft Azure Essentials, Career Essentials in Cybersecurity, GitHub Copilot for Developers
 
 ## `> beyond_the_code`
-
-I read constantly. I travel when I can and love seeing how different cultures approach the same problems in different ways. I mentor because someone once mentored me, and I don't take that lightly. I drink too much coffee, and I have more side-project ideas than hours in the day.
+I listen music and make a playist for fun. I love seeing Art and got to the muesuems. I mentor because someone once mentored me, and I don't take that lightly. I drink too much coffee, and I have more side project ideas than hours in the day.
 
 ---
 
